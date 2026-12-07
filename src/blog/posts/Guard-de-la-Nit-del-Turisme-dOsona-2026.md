@@ -9,7 +9,7 @@ imageAlt: Castanya Viva
 seoTitle: Castanya Viva
 seoDescription: Osona Turisme 2026
 tags:
-  - Castanya Viva
+  - Castanya de Viladrau Premis
   - Osona Turisme
 featured: true
 ---
